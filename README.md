@@ -31,7 +31,7 @@ My day-to-day work spans mobile and web interfaces, API-backed applications, and
 
 ## Engineering toolkit
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React and React Native" title="React and React Native" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript" />
@@ -46,39 +46,10 @@ My day-to-day work spans mobile and web interfaces, API-backed applications, and
 ## Languages across my public repositories
 
 <!-- LANGUAGES:START -->
-<p>Aggregated by source-code bytes across my public, non-fork, non-archived repositories.</p>
-
-<table>
-  <thead><tr><th>Language</th><th>Share</th><th>Repositories</th></tr></thead>
-  <tbody>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="20" height="20" alt="" /> TypeScript</td><td>67.0%</td><td>24</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="20" height="20" alt="" /> JavaScript</td><td>16.7%</td><td>32</td></tr>
-  <tr><td>CSS</td><td>3.8%</td><td>17</td></tr>
-  <tr><td>HTML</td><td>3.2%</td><td>20</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="20" height="20" alt="" /> Kotlin</td><td>2.8%</td><td>11</td></tr>
-  <tr><td>PLpgSQL</td><td>2.1%</td><td>2</td></tr>
-  <tr><td>MDX</td><td>0.8%</td><td>2</td></tr>
-  <tr><td>SCSS</td><td>0.7%</td><td>3</td></tr>
-  <tr><td>Ruby</td><td>0.5%</td><td>10</td></tr>
-  <tr><td>TSQL</td><td>0.5%</td><td>1</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="20" height="20" alt="" /> Python</td><td>0.4%</td><td>1</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="20" height="20" alt="" /> Shell</td><td>0.3%</td><td>2</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="20" height="20" alt="" /> Go</td><td>0.3%</td><td>2</td></tr>
-  <tr><td>Objective-C</td><td>0.3%</td><td>4</td></tr>
-  <tr><td>Swift</td><td>0.2%</td><td>6</td></tr>
-  <tr><td>C++</td><td>0.2%</td><td>1</td></tr>
-  <tr><td>Objective-C++</td><td>0.1%</td><td>4</td></tr>
-  <tr><td>Dockerfile</td><td>0.1%</td><td>6</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="20" height="20" alt="" /> Nix</td><td>0.1%</td><td>3</td></tr>
-  <tr><td>Java</td><td>0.0%</td><td>1</td></tr>
-  <tr><td>Rust</td><td>0.0%</td><td>1</td></tr>
-  <tr><td>Pug</td><td>0.0%</td><td>1</td></tr>
-  <tr><td>Elixir</td><td>0.0%</td><td>1</td></tr>
-  <tr><td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="20" height="20" alt="" /> C#</td><td>0.0%</td><td>1</td></tr>
-  </tbody>
-</table>
-
-<sub>Automatically refreshed weekly by GitHub Actions.</sub>
+<p align="center">
+  <img src="./assets/languages-sankey.svg" alt="Sankey flow from public repositories to programming languages, with language share and repository counts" />
+</p>
+<p align="center"><sub>Flow width represents source-code bytes. All detected languages are shown; GitHub Actions refreshes the diagram weekly.</sub></p>
 <!-- LANGUAGES:END -->
 
 ## Selected work
