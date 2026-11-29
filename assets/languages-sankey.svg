@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="736" viewBox="0 0 1040 736" role="img" aria-labelledby="title description">
+<title id="title">Programming language usage across public repositories</title>
+<desc id="description">A Sankey diagram flowing from public repositories to 24 programming languages. Link widths represent source-code bytes.</desc>
+<rect width="1040" height="736" fill="#0d1117" rx="8" />
+<path d="M164,197.9950265251989C380,197.9950265251989,380,197.9950265251989,596,197.9950265251989" fill="none" stroke="#58a6ff" stroke-width="331.9900530503978" opacity="0.38" />
+<path d="M164,405.6333554376657C380,405.6333554376657,380,413.6333554376657,596,413.6333554376657" fill="none" stroke="#a371f7" stroke-width="83.2866047745358" opacity="0.38" />
+<path d="M164,456.698673740053C380,456.698673740053,380,472.698673740053,596,472.698673740053" fill="none" stroke="#3fb950" stroke-width="18.844031830238723" opacity="0.38" />
+<path d="M164,474.04118037135277C380,474.04118037135277,380,498.0411803713527,596,498.0411803713527" fill="none" stroke="#f78166" stroke-width="15.840981432360742" opacity="0.38" />
+<path d="M164,488.92911140583556C380,488.92911140583556,380,520.9291114058354,596,520.9291114058354" fill="none" stroke="#d2a8ff" stroke-width="13.934880636604774" opacity="0.38" />
+<path d="M164,501.04257294429704C380,501.04257294429704,380,541.042572944297,596,541.042572944297" fill="none" stroke="#79c0ff" stroke-width="10.292042440318301" opacity="0.38" />
+<path d="M164,508.0902519893899C380,508.0902519893899,380,556.0902519893898,596,556.0902519893898" fill="none" stroke="#ffa657" stroke-width="3.8033156498673737" opacity="0.38" />
+<path d="M164,511.7262599469496C380,511.7262599469496,380,567.7262599469495,596,567.7262599469495" fill="none" stroke="#56d364" stroke-width="3.468700265251989" opacity="0.38" />
+<path d="M164,514.6075596816977C380,514.6075596816977,380,578.6075596816976,596,578.6075596816976" fill="none" stroke="#ff7b72" stroke-width="2.2938992042440316" opacity="0.38" />
+<path d="M164,516.8922413793103C380,516.8922413793103,380,588.8922413793102,596,588.8922413793102" fill="none" stroke="#e3b341" stroke-width="2.275464190981432" opacity="0.38" />
+<path d="M164,519.0755305039788C380,519.0755305039788,380,599.0755305039787,596,599.0755305039787" fill="none" stroke="#a5d6ff" stroke-width="2.0911140583554375" opacity="0.38" />
+<path d="M164,520.8935676392573C380,520.8935676392573,380,608.8935676392572,596,608.8935676392572" fill="none" stroke="#f0f6fc" stroke-width="1.5449602122015913" opacity="0.38" />
+<path d="M164,522.3772546419098C380,522.3772546419098,380,618.3772546419096,596,618.3772546419096" fill="none" stroke="#58a6ff" stroke-width="1.4224137931034482" opacity="0.38" />
+<path d="M164,523.7111405835543C380,523.7111405835543,380,627.7111405835542,596,627.7111405835542" fill="none" stroke="#a371f7" stroke-width="1.2453580901856762" opacity="0.38" />
+<path d="M164,524.8424403183024C380,524.8424403183024,380,636.8424403183022,596,636.8424403183022" fill="none" stroke="#3fb950" stroke-width="1.0172413793103448" opacity="0.38" />
+<path d="M164,525.8222148541114C380,525.8222148541114,380,645.8222148541113,596,645.8222148541113" fill="none" stroke="#f78166" stroke-width="0.9423076923076922" opacity="0.38" />
+<path d="M164,526.5818965517242C380,526.5818965517242,380,654.5818965517241,596,654.5818965517241" fill="none" stroke="#d2a8ff" stroke-width="0.5770557029177719" opacity="0.38" />
+<path d="M164,527.137400530504C380,527.137400530504,380,663.1374005305039,596,663.1374005305039" fill="none" stroke="#79c0ff" stroke-width="0.5339522546419098" opacity="0.38" />
+<path d="M164,527.5514588859417C380,527.5514588859417,380,671.5514588859415,596,671.5514588859415" fill="none" stroke="#ffa657" stroke-width="0.29416445623342174" opacity="0.38" />
+<path d="M164,527.7760610079575C380,527.7760610079575,380,679.7760610079574,596,679.7760610079574" fill="none" stroke="#56d364" stroke-width="0.15503978779840846" opacity="0.38" />
+<path d="M164,527.9013262599469C380,527.9013262599469,380,687.9013262599468,596,687.9013262599468" fill="none" stroke="#ff7b72" stroke-width="0.09549071618037135" opacity="0.38" />
+<path d="M164,527.9673076923077C380,527.9673076923077,380,695.9673076923076,596,695.9673076923076" fill="none" stroke="#e3b341" stroke-width="0.03647214854111405" opacity="0.38" />
+<path d="M164,527.9901856763925C380,527.9901856763925,380,703.9901856763923,596,703.9901856763923" fill="none" stroke="#a5d6ff" stroke-width="0.009283819628647215" opacity="0.38" />
+<path d="M164,527.9974137931034C380,527.9974137931034,380,711.9974137931032,596,711.9974137931032" fill="none" stroke="#f0f6fc" stroke-width="0.005172413793103448" opacity="0.38" />
+<rect x="150" y="32" width="14" height="496.0000000000001" rx="2" fill="#8b949e" />
+<rect x="596" y="32" width="14" height="331.9900530503978" rx="2" fill="#58a6ff" />
+<rect x="596" y="371.9900530503978" width="14" height="83.28660477453582" rx="2" fill="#a371f7" />
+<rect x="596" y="463.27665782493364" width="14" height="18.84403183023869" rx="2" fill="#3fb950" />
+<rect x="596" y="490.1206896551723" width="14" height="15.840981432360763" rx="2" fill="#f78166" />
+<rect x="596" y="513.9616710875331" width="14" height="13.934880636604817" rx="2" fill="#d2a8ff" />
+<rect x="596" y="535.8965517241379" width="14" height="10.292042440318255" rx="2" fill="#79c0ff" />
+<rect x="596" y="554.1885941644562" width="14" height="3.803315649867386" rx="2" fill="#ffa657" />
+<rect x="596" y="565.9919098143235" width="14" height="3.4687002652519823" rx="2" fill="#56d364" />
+<rect x="596" y="577.4606100795755" width="14" height="2.293899204243985" rx="2" fill="#ff7b72" />
+<rect x="596" y="587.7545092838195" width="14" height="2.275464190981438" rx="2" fill="#e3b341" />
+<rect x="596" y="598.029973474801" width="14" height="2.0911140583554015" rx="2" fill="#a5d6ff" />
+<rect x="596" y="608.1210875331564" width="14" height="1.544960212201545" rx="2" fill="#f0f6fc" />
+<rect x="596" y="617.6660477453579" width="14" height="1.4224137931034875" rx="2" fill="#58a6ff" />
+<rect x="596" y="627.0884615384614" width="14" height="1.2453580901857322" rx="2" fill="#a371f7" />
+<rect x="596" y="636.3338196286471" width="14" height="1.0172413793103487" rx="2" fill="#3fb950" />
+<rect x="596" y="645.3510610079575" width="14" height="0.942307692307736" rx="2" fill="#f78166" />
+<rect x="596" y="654.2933687002652" width="14" height="0.5770557029177326" rx="2" fill="#d2a8ff" />
+<rect x="596" y="662.8704244031829" width="14" height="0.5339522546419175" rx="2" fill="#79c0ff" />
+<rect x="596" y="671.4043766578249" width="14" height="0.29416445623337495" rx="2" fill="#ffa657" />
+<rect x="596" y="679.6985411140582" width="14" height="0.1550397877983869" rx="2" fill="#56d364" />
+<rect x="596" y="687.8535809018566" width="14" height="0.09549071618039306" rx="2" fill="#ff7b72" />
+<rect x="596" y="695.949071618037" width="14" height="0.03647214854106551" rx="2" fill="#e3b341" />
+<rect x="596" y="703.9855437665781" width="14" height="0.009283819628535639" rx="2" fill="#a5d6ff" />
+<rect x="596" y="711.9948275862066" width="14" height="0.005172413793047781" rx="2" fill="#f0f6fc" />
+<text x="140" y="280.00000000000006" text-anchor="end" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Public repositories</text>
+<path d="M 614 197.9950265251989 H 682 V 36 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="36" dominant-baseline="middle" fill="#c9d1d9" font-size="13">TypeScript  ·  66.9%  ·  24 repos</text>
+<path d="M 614 413.6333554376657 H 682 V 64 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="64" dominant-baseline="middle" fill="#c9d1d9" font-size="13">JavaScript  ·  16.8%  ·  33 repos</text>
+<path d="M 614 472.698673740053 H 682 V 92 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="92" dominant-baseline="middle" fill="#c9d1d9" font-size="13">CSS  ·  3.8%  ·  17 repos</text>
+<path d="M 614 498.0411803713527 H 682 V 120 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="120" dominant-baseline="middle" fill="#c9d1d9" font-size="13">HTML  ·  3.2%  ·  20 repos</text>
+<path d="M 614 520.9291114058356 H 682 V 148 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="148" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Kotlin  ·  2.8%  ·  11 repos</text>
+<path d="M 614 541.042572944297 H 682 V 176 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="176" dominant-baseline="middle" fill="#c9d1d9" font-size="13">PLpgSQL  ·  2.1%  ·  2 repos</text>
+<path d="M 614 556.0902519893898 H 682 V 204 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="204" dominant-baseline="middle" fill="#c9d1d9" font-size="13">MDX  ·  0.8%  ·  2 repos</text>
+<path d="M 614 567.7262599469495 H 682 V 232 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="232" dominant-baseline="middle" fill="#c9d1d9" font-size="13">SCSS  ·  0.7%  ·  3 repos</text>
+<path d="M 614 578.6075596816975 H 682 V 260 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="260" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Ruby  ·  0.5%  ·  10 repos</text>
+<path d="M 614 588.8922413793102 H 682 V 288 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="288" dominant-baseline="middle" fill="#c9d1d9" font-size="13">TSQL  ·  0.5%  ·  1 repos</text>
+<path d="M 614 599.0755305039786 H 682 V 316 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="316" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Python  ·  0.4%  ·  1 repos</text>
+<path d="M 614 608.8935676392571 H 682 V 344 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="344" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Shell  ·  0.3%  ·  2 repos</text>
+<path d="M 614 618.3772546419096 H 682 V 372 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="372" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Go  ·  0.3%  ·  2 repos</text>
+<path d="M 614 627.7111405835542 H 682 V 400 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="400" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Objective-C  ·  0.3%  ·  4 repos</text>
+<path d="M 614 636.8424403183024 H 682 V 428 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="428" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Swift  ·  0.2%  ·  6 repos</text>
+<path d="M 614 645.8222148541113 H 682 V 456 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="456" dominant-baseline="middle" fill="#c9d1d9" font-size="13">C++  ·  0.2%  ·  1 repos</text>
+<path d="M 614 654.5818965517241 H 682 V 484 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="484" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Objective-C++  ·  0.1%  ·  4 repos</text>
+<path d="M 614 663.1374005305039 H 682 V 512 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="512" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Dockerfile  ·  0.1%  ·  6 repos</text>
+<path d="M 614 671.5514588859415 H 682 V 540 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="540" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Nix  ·  &lt;0.1%  ·  3 repos</text>
+<path d="M 614 679.7760610079574 H 682 V 568 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="568" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Java  ·  &lt;0.1%  ·  1 repos</text>
+<path d="M 614 687.9013262599468 H 682 V 596 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="596" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Rust  ·  &lt;0.1%  ·  1 repos</text>
+<path d="M 614 695.9673076923075 H 682 V 624 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="624" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Pug  ·  &lt;0.1%  ·  1 repos</text>
+<path d="M 614 703.9901856763923 H 682 V 652 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="652" dominant-baseline="middle" fill="#c9d1d9" font-size="13">Elixir  ·  &lt;0.1%  ·  1 repos</text>
+<path d="M 614 711.9974137931031 H 682 V 680 H 692" fill="none" stroke="#484f58" stroke-width="1" /><text x="700" y="680" dominant-baseline="middle" fill="#c9d1d9" font-size="13">C#  ·  &lt;0.1%  ·  1 repos</text>
+</svg>
