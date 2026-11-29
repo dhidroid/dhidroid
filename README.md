@@ -15,14 +15,13 @@
 ██║░░░██║╚██╔╝██║  ██║░░██║██╔══██║██║██║░░██║██╔══██╗██║░░██║██║██║░░██║
 ██║░░░██║░╚═╝░██║  ██████╔╝██║░░██║██║██████╔╝██║░░██║╚█████╔╝██║██████╔╝
 ╚═╝░░░╚═╝░░░░░╚═╝  ╚═════╝░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝░╚════╝░╚═╝╚═════╝░
-</pre>
+</div>
 
-<p align="center">
-  <strong>I build practical software with thoughtful UX and maintainable foundations.</strong><br />
-  <a href="https://dhidroid.vercel.app">Portfolio</a> ·
-  <a href="https://linkedin.com/in/dhidroid-rndev">LinkedIn</a> ·
-  <a href="https://github.com/dhidroid">GitHub</a>
-</p>
+<div align="center">
+  
+**I build practical software with thoughtful UX and maintainable foundations.**
+
+[Portfolio](https://dhidroid.vercel.app) · [LinkedIn](https://linkedin.com/in/dhidroid-rndev) · [GitHub](https://github.com/dhidroid)
 
 </div>
 
