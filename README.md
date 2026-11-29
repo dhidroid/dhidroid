@@ -13,6 +13,8 @@
 ╚═╝░░░╚═╝░░░░░╚═╝  ╚═════╝░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝░╚════╝░╚═╝╚═════╝░
 
 
+<div align="center">
+  
 **I build practical software with thoughtful UX and maintainable foundations.**
 
 [Portfolio](https://dhidroid.vercel.app) · [LinkedIn](https://linkedin.com/in/dhidroid-rndev) · [GitHub](https://github.com/dhidroid)
