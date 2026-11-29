@@ -3,9 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "update:languages": "node scripts/update-languages.mjs"
+    "update:languages": "node scripts/update-languages.mjs",
+    "generate:animation": "node scripts/generate-profile-animation.mjs"
   },
   "dependencies": {
-    "d3-sankey": "^0.12.3"
+    "d3-shape": "^3.2.0",
+    "gifenc": "^1.0.3"
   }
 }

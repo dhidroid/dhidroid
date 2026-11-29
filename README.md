@@ -1,4 +1,8 @@
 <div align="center">
+
+<img src="./assets/profile-animation.gif" width="520" alt="Animated blue ASCII pixel-art portrait" />
+
+<pre align="center">
 ██╗░░██╗███████╗██╗░░░██╗  ████████╗██╗░░██╗███████╗██████╗░███████╗
 ██║░░██║██╔════╝╚██╗░██╔╝  ╚══██╔══╝██║░░██║██╔════╝██╔══██╗██╔════╝
 ███████║█████╗░░░╚████╔╝░  ░░░██║░░░███████║█████╗░░██████╔╝█████╗░░
@@ -11,13 +15,14 @@
 ██║░░░██║╚██╔╝██║  ██║░░██║██╔══██║██║██║░░██║██╔══██╗██║░░██║██║██║░░██║
 ██║░░░██║░╚═╝░██║  ██████╔╝██║░░██║██║██████╔╝██║░░██║╚█████╔╝██║██████╔╝
 ╚═╝░░░╚═╝░░░░░╚═╝  ╚═════╝░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝░╚════╝░╚═╝╚═════╝░
+</pre>
 
-
-<div align="center">
-  
-**I build practical software with thoughtful UX and maintainable foundations.**
-
-[Portfolio](https://dhidroid.vercel.app) · [LinkedIn](https://linkedin.com/in/dhidroid-rndev) · [GitHub](https://github.com/dhidroid)
+<p align="center">
+  <strong>I build practical software with thoughtful UX and maintainable foundations.</strong><br />
+  <a href="https://dhidroid.vercel.app">Portfolio</a> ·
+  <a href="https://linkedin.com/in/dhidroid-rndev">LinkedIn</a> ·
+  <a href="https://github.com/dhidroid">GitHub</a>
+</p>
 
 </div>
 
@@ -47,9 +52,9 @@ My day-to-day work spans mobile and web interfaces, API-backed applications, and
 
 <!-- LANGUAGES:START -->
 <p align="center">
-  <img src="./assets/languages-sankey.svg" alt="Sankey flow from public repositories to programming languages, with language share and repository counts" />
+  <img src="./assets/languages-arc.svg" alt="Arc diagram of programming languages used together across public repositories" />
 </p>
-<p align="center"><sub>Flow width represents source-code bytes. All detected languages are shown; GitHub Actions refreshes the diagram weekly.</sub></p>
+<p align="center"><sub>Each arc connects languages used in the same repository; thicker arcs mean more shared repositories. Larger nodes appear in more repositories.</sub></p>
 <!-- LANGUAGES:END -->
 
 ## Selected work
@@ -60,10 +65,12 @@ My day-to-day work spans mobile and web interfaces, API-backed applications, and
 
 ## GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhidroid&show_icons=true&theme=great-gatsby&hide_border=true" alt="Dhidroid's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhidroid&layout=compact&theme=great-gatsby&hide_border=true" alt="Most used languages on GitHub" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top"><img width="440" src="https://github-readme-stats.vercel.app/api?username=dhidroid&show_icons=true&theme=great-gatsby&hide_border=true" alt="Dhidroid's GitHub statistics" /></td>
+    <td align="center" valign="top"><img width="440" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhidroid&layout=compact&theme=great-gatsby&hide_border=true" alt="Most used languages on GitHub" /></td>
+  </tr>
+</table>
 
 ---
 
