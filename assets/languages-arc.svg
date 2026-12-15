@@ -90,17 +90,17 @@
 <path d="M178.96,600L182.653,596C186.347,592,193.733,584,201.12,584C208.507,584,215.893,592,219.587,596L223.28,600" fill="none" stroke="#58a6ff" stroke-width="2.384962500721156" stroke-linecap="round" opacity="0.17"><title>HTML and Kotlin appear together in 2 public repositories</title></path>
 <path d="M90.32,600L94.013,596C97.707,592,105.093,584,112.48,584C119.867,584,127.253,592,130.947,596L134.64,600" fill="none" stroke="#58a6ff" stroke-width="4.7068905956085185" stroke-linecap="round" opacity="0.47"><title>JavaScript and CSS appear together in 14 public repositories</title></path>
 <line x1="32" y1="600" x2="1168" y2="600" stroke="#484f58" stroke-width="1" />
-<circle cx="46" cy="600" r="7.264014327112209" fill="#58a6ff"><title>TypeScript: 24 repositories, 66.6% of detected source bytes</title></circle>
+<circle cx="46" cy="600" r="7.264014327112209" fill="#58a6ff"><title>TypeScript: 24 repositories, 66.5% of detected source bytes</title></circle>
 <text x="49" y="618" transform="rotate(90 49 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">TypeScript · 24</text>
-<circle cx="90.32" cy="600" r="8" fill="#a371f7"><title>JavaScript: 33 repositories, 16.9% of detected source bytes</title></circle>
+<circle cx="90.32" cy="600" r="8" fill="#a371f7"><title>JavaScript: 33 repositories, 17.1% of detected source bytes</title></circle>
 <text x="93.32" y="618" transform="rotate(90 93.32 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">JavaScript · 33</text>
-<circle cx="134.64" cy="600" r="6.588702812826368" fill="#3fb950"><title>CSS: 17 repositories, 3.8% of detected source bytes</title></circle>
+<circle cx="134.64" cy="600" r="6.588702812826368" fill="#3fb950"><title>CSS: 17 repositories, 3.9% of detected source bytes</title></circle>
 <text x="137.64" y="618" transform="rotate(90 137.64 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">CSS · 17</text>
 <circle cx="178.96" cy="600" r="6.988620176087328" fill="#f78166"><title>HTML: 21 repositories, 3.2% of detected source bytes</title></circle>
 <text x="181.96" y="618" transform="rotate(90 181.96 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">HTML · 21</text>
 <circle cx="223.28" cy="600" r="5.886751345948129" fill="#d2a8ff"><title>Kotlin: 11 repositories, 2.8% of detected source bytes</title></circle>
 <text x="226.28" y="618" transform="rotate(90 226.28 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">Kotlin · 11</text>
-<circle cx="267.6" cy="600" r="4.230914909793327" fill="#79c0ff"><title>PLpgSQL: 2 repositories, 2.1% of detected source bytes</title></circle>
+<circle cx="267.6" cy="600" r="4.230914909793327" fill="#79c0ff"><title>PLpgSQL: 2 repositories, 2.0% of detected source bytes</title></circle>
 <text x="270.6" y="618" transform="rotate(90 270.6 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">PLpgSQL · 2</text>
 <circle cx="311.92" cy="600" r="4.230914909793327" fill="#58a6ff"><title>MDX: 2 repositories, 0.8% of detected source bytes</title></circle>
 <text x="314.92" y="618" transform="rotate(90 314.92 618)" text-anchor="start" dominant-baseline="middle" fill="#c9d1d9" font-size="12">MDX · 2</text>
